@@ -2,13 +2,8 @@ The syntax of the Classic Forum is basically a BB dialect. It consists only of b
 
 ## Examples
 
-
-### empty tags
-
-    [url=http://example.org/]
-    [remote-signature href=http://example.org/cgi-bin/sig.pl]
-
-### block tags
+    [url]http://example.org/[/url]
+    [remote-signature]http://example.org/cgi-bin/sig.pl[/remote-signature]
 
     [code]
     some code
