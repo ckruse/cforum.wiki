@@ -1,4 +1,4 @@
-The syntax of the Classic Forum is basically a BB dialect. It consists of tags and empty tags. Each tag may have parameters and (exactly one) argument. Empty tags have to have at least one named argument or one unnamed argument. A named argument is something in the form `[tag param1=value param2=value]`. An unnamed argument is just a value after the tag with an equal sign before it: `[tag=value]`
+The syntax of the Classic Forum is basically a BB dialect. It consists only of block tags. Each tag may have named arguments and (exactly one) unnamed argument. A named argument is something in the form `[tag param1=value param2=value]`. An unnamed argument is just a value after the tag with an equal sign before it: `[tag=value]`
 
 ## Examples
 
