@@ -30,3 +30,7 @@ Generates a link. The Tag consists of two forms: empty and block. It has one unn
 ### `[img]`
 
 Generates an img tag. It has an unnamed argument and may optionally use the block form; in this case the content is the content for the `alt` attribute. If no content is given, the content of the `alt` attribute is empty.
+
+### `[code]`
+
+Generates a <code> tag. Exists only in block mode. Optionally one unnamed argument defining the language.
