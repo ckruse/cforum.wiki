@@ -28,4 +28,4 @@ Generates an img tag. It has an unnamed argument and may optionally use the bloc
 
 ### `[code]`
 
-Generates a <code> tag. Exists only in block mode. Optionally one unnamed argument defining the language.
+Generates a `<code>` tag. Exists only in block mode. Optionally one unnamed argument defining the language.
