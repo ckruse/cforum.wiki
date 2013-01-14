@@ -16,7 +16,7 @@ Frei-Text, anscheinend noch ohne Verwendung.
 ### Einträge pro Seite
 Auf der Thread-Übersichtsseite eines Forums werden diese Anzahl Postings dargestellt, unabhängig von der Zahl ihrer Antworten.
 ### Archiv benutzen
-… (TODO derzeit unklar)
+Wird diese Funktion aktiviert, bekommen Thread nach bestimmten Kriterien den Archiv-Status und damit nicht mehr beantwortbar. Die Kriterien sind derzeit noch nicht konfigurierbar. Als Test ist eingestellt, dass ein Thread nach 50 Postings archiviert wird und nach 150 Postings der Thread, dessen neueste Antwort am ältesten ist.
 ### Zitat-Zeichen
 anscheinend (noch) ohne Funktion
 ### Alte Nachricht zitieren
