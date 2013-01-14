@@ -7,8 +7,8 @@ Das ist der eigentliche Name eines Forums. Er wird unter anderem in der Auflistu
 Wenn der Name zu lang ist, kann der Kurzname in einigen Auflistungen für etwas mehr Übersicht sorgen. Er findet zum Beispiel Anwendung in der All-Ansicht.
 ### Slug
 Diese Kurzform des Forumsnamens findet Anwendung in URLs.
-### Öffentlich
-Um ein Forum sehen zu können, das nicht als öffentlich gekennzeichnet ist, muss ein Benutzer angemeldet und in einer Gruppe mit mindestens Leseberechtigung sein.
+### (Standard permissions)
+Das sind die Berechtigungen für unangemeldete Besucher. Sie haben eneweder "Kein(en) Zugriff", können nur "Lesen" oder auch "Schreiben".
 ### Beschreibung
 Frei-Text, anscheinend noch ohne Verwendung.
 
