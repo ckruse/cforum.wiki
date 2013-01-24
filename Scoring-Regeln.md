@@ -4,8 +4,8 @@
 * der **Voter** bekommt **keine Punkte**
 
 # negativ-Voting
-* der **Postingersteller** bekommt **-1 Punkte**
-* das **Posting** bekommt **-1 Punkte**
+* der **Postingersteller** bekommt **-1 Punkt**
+* das **Posting** bekommt **-1 Punkt**
 * der **Voter** bekommt **-1 Punkt**
 
 <!--
