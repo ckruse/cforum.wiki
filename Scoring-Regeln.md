@@ -7,8 +7,5 @@
 * der **Postingersteller** bekommt **-1 Punkt**
 * das **Posting** bekommt **-1 Punkt**
 * der **Voter** bekommt **-1 Punkt**
-
-<!--
-## Sonstiges
 * bei einem negativen Punktestand kann man nicht mehr negativ bewerten
--->
+
