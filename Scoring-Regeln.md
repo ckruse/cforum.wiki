@@ -7,5 +7,7 @@
 * der **Postingersteller** bekommt **-1 Punkt**
 * das **Posting** bekommt **-1 Punkt**
 * der **Voter** bekommt **-1 Punkt**
-* bei einem negativen Punktestand kann man nicht mehr negativ bewerten
+* bei einem Punktestand <= 0 kann man nicht mehr negativ bewerten
+* die Punkte eines Users können nicht unter -1 fallen
+
 
