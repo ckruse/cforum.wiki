@@ -53,9 +53,7 @@ sudo apt-get install postgresql-contrib-9.3
 Das cforum benötigt während der Installation einen Datenbank-Superuser.
 
 ```shell
-sudo -u postgres psql
-create user mustermann superuser
-\q
+sudo -u postgres createuser -s mustermann
 ```
 
 Die Datei `config/database.yml` muss dementsprechend angepasst werden. Das heißt, dass _ckruse_ durch _mustermann_ ersetzt werden muss.
