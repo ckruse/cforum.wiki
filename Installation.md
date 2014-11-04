@@ -1,12 +1,10 @@
-## Installation
-
 Diese Installations-Anleitung basiert auf der folgenden Diskussion: https://github.com/ckruse/cforum/issues/153
 
 Diese Schritte wurden erfolgreich auf einem "Linux Mint Maya"-System getestet. Für andere Linux-Derivate und -Versionen ist diese Anleitung nur eingeschränkt tauglich.
 
 _mustermann_ sollte in den folgenden Anweisungen durch euren Linux-Benutzernamen ersetzt werden.
 
-### Ruby
+## Ruby
 1. Ruby Version Manager (RVM). Die offiziellen Paketquellen verweise auf eine veraltete Version. Die aktuelle RVM lässt sich folgendermaßen installieren:
 `sudo \curl -sSL https://get.rvm.io | bash`
 2. Um RVM sofort in der Shell-Sitzung nutzen zu können, kann man den Vorschlag des Installations-Assistenten aus dem vorherigen Schritt folgen und folgende Anweisung ausführen:
@@ -24,7 +22,7 @@ rvm install ruby 2.1.2
 rvm use --default ruby-2.1.2
 ```
 
-### PostgreSQL
+## PostgreSQL
 Auch hier verweisen die offiziellen Paketquellen auf veraltete Versionen.
 Für die nächsten Schritte dient ein [Artikel](https://wiki.postgresql.org/wiki/Apt) aus dem offiziellen PostgreSQL-Wiki als Vorlage
 
@@ -50,7 +48,7 @@ sudo apt-get install libpq-dev
 sudo apt-get install postgresql-contrib-9.3
 ```
 
-### Datenbank
+## Datenbank
 
 Das cforum benötigt während der Installation einen Datenbank-Superuser.
 
