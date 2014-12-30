@@ -4,6 +4,9 @@ Diese Schritte wurden erfolgreich auf einem "Linux Mint Maya"-System getestet. F
 
 _mustermann_ sollte in den folgenden Anweisungen durch euren Linux-Benutzernamen ersetzt werden.
 
+## cURL
+`sudo apt-get install curl`
+
 ## Ruby
 1. Ruby Version Manager (RVM). Die offiziellen Paketquellen verweise auf eine veraltete Version. Die aktuelle RVM lässt sich folgendermaßen installieren:
 `sudo \curl -sSL https://get.rvm.io | bash`
