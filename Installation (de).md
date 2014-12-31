@@ -4,16 +4,10 @@ Diese Schritte wurden erfolgreich auf einem "Linux Mint Maya"-System getestet. F
 
 _mustermann_ sollte in den folgenden Anweisungen durch euren Linux-Benutzernamen ersetzt werden.
 
-## cURL, git
+## cURL
 ~~~~shell
 sudo apt-get install curl
 sudo apt-get install git
-~~~~
-Es muss ein Arbeitsverzeichnis angelegt, etwa `mustermann/cforum`, und git vorbereitet werden.
-~~~~shell
-mkdir cforum
-cd cforum
-git init
 ~~~~
 
 ## Ruby
@@ -70,12 +64,20 @@ sudo -u postgres createuser -s mustermann
 
 Die Datei `config/database.yml` muss dementsprechend angepasst werden. Das heißt, dass _ckruse_ durch _mustermann_ ersetzt werden muss.
 
+## git
+Es muss ein Arbeitsverzeichnis angelegt, etwa `mustermann/cforum`, und git vorbereitet werden.
+~~~~shell
+mkdir cforum
+cd cforum
+git init
+~~~~
+
 ## cforum
 
 ```shell
 gem install bundler
 git clone https://github.com/ckruse/cforum.git
-cd cforum
+cd cforum #aktueller Pfad ist jetzt mustermann/cforum/cforum
 bundle install
 rake db:create
 rake db:migrate
