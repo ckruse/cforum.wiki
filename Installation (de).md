@@ -64,20 +64,12 @@ sudo -u postgres createuser -s mustermann
 
 Die Datei `config/database.yml` muss dementsprechend angepasst werden. Das heißt, dass _ckruse_ durch _mustermann_ ersetzt werden muss.
 
-## git
-Es muss ein Arbeitsverzeichnis angelegt, etwa `mustermann/cforum`, und git vorbereitet werden.
-~~~~shell
-mkdir cforum
-cd cforum
-git init
-~~~~
-
 ## cforum
 
 ```shell
-gem install bundler
 git clone https://github.com/ckruse/cforum.git
-cd cforum #aktueller Pfad ist jetzt mustermann/cforum/cforum
+cd cforum
+gem install bundler
 bundle install
 rake db:create
 rake db:migrate
