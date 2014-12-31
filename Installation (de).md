@@ -46,7 +46,7 @@ sudo apt-get install postgresql-9.3 pgadmin3
 Die folgenden Schritte stammen nicht aus der PostgreSQL-Anleitung, sind aber für das cforum obligatorisch.
 
 ```shell
-sudo apt-get install postgre-server-dev-9.3
+sudo apt-get install postgresql-server-dev-9.3
 sudo apt-get install libpq-dev
 sudo apt-get install postgresql-contrib-9.3
 ```
