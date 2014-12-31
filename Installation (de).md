@@ -9,6 +9,12 @@ _mustermann_ sollte in den folgenden Anweisungen durch euren Linux-Benutzernamen
 sudo apt-get install curl
 sudo apt-get install git
 ~~~~
+Es muss ein Arbeitsverzeichnis angelegt, etwa `mustermann/cforum`, und git vorbereitet werden.
+~~~~shell
+mkdir cforum
+cd cforum
+git init
+~~~~
 
 ## Ruby
 1. Ruby Version Manager (RVM). Die offiziellen Paketquellen verweise auf eine veraltete Version. Die aktuelle RVM lässt sich folgendermaßen installieren:
