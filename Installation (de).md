@@ -54,6 +54,13 @@ sudo apt-get install libpq-dev
 sudo apt-get install postgresql-contrib-9.3
 ```
 
+## ImageMagick
+
+Für Avatare wird als Runtime-Requirement ImageMagick benötigt.
+
+``` shell
+sudo apt-get install imagemagick
+```
 ## Datenbank
 
 Das cforum benötigt während der Installation einen Datenbank-Superuser.
