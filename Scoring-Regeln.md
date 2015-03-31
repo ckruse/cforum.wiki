@@ -3,6 +3,10 @@
 * das **Posting** bekommt **1 Punkt**
 * der **Voter** bekommt **keine Punkte**
 
+## akzeptierte Antwort
+* der **Postingersteller** bekommt **15 Punkte**
+* der **Voter** bekommt **keine Punkte**
+
 ## negativ-Voting
 * der **Postingersteller** bekommt **-1 Punkt**
 * das **Posting** bekommt **-1 Punkt**
