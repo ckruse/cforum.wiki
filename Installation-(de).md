@@ -16,16 +16,16 @@ sudo apt-get install git
 2. Um RVM sofort in der Shell-Sitzung nutzen zu können, kann man den Vorschlag des Installations-Assistenten aus dem vorherigen Schritt folgen und folgende Anweisung ausführen:
 `source /home/mustermann/.rvm/scripts/rvm`
 3. Mit RVM wird dann eine passende Ruby-Version installiert.
-`rvm install ruby 2.1.2`
-4. Ruby 2.1.2 zum Standard-Ruby ernennen: `rvm use --default ruby-2.1.2`
+`rvm install ruby 2.3`
+4. Ruby 2.1.2 zum Standard-Ruby ernennen: `rvm use --default ruby-2.3`
 
 TL;DR:
 
 ```shell
 sudo \curl -sSL https://get.rvm.io | bash
 source /home/mustermann/.rvm/scripts/rvm
-rvm install ruby 2.1.2
-rvm use --default ruby-2.1.2
+rvm install ruby 2.3
+rvm use --default ruby-2.3
 ```
 
 ## PostgreSQL
